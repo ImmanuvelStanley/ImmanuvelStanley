@@ -6,7 +6,7 @@
   <a href="mailto:immanuvelstanley@gmail.com"><img src="https://img.shields.io/badge/Email-282344?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
-## About
+## ABOUT
 
 I'm **Immanuvel Stanley A**, a Computer Science Engineering graduate from Saveetha Engineering College, based in Chennai, India. My interests span software development, modern web applications, UI/UX design and AI-powered solutions.
 
@@ -17,7 +17,7 @@ Through internships and personal projects, I've gained practical exposure to the
 | B.E. Computer Science · 2026 | Full-stack AI training & UI/UX internships | Entry-level software, IT and technology opportunities |
 | CGPA: 7.8 | SkyllX · Retech Solutions | Web technologies · AI · Product design |
 
-## Selected work
+## PROJECTS
 
 ### AuraTrade — Financial Trading Screener
 [![Explore AuraTrade](https://img.shields.io/badge/Live_project-6554D9?style=flat-square&logo=vercel&logoColor=white)](https://auratrade.in) [![Source code](https://img.shields.io/badge/Source_code-282344?style=flat-square&logo=github&logoColor=white)](https://github.com/ImmanuvelStanley/Auratrade)
@@ -40,7 +40,7 @@ A browser-based visual editor for designing and previewing frontend components i
 
 **Stack:** React · TypeScript
 
-## Professional experience
+## PROFESSIONAL EXPERIENCE
 
 **AI Full Stack Developer Intern (Python) — SkyllX, Bengaluru**  
 `SEP 2026 — DEC 2026`
@@ -55,7 +55,7 @@ A browser-based visual editor for designing and previewing frontend components i
 - Collaborated with a cross-functional Agile team to translate requirements into design specifications throughout the SDLC.
 - Supported developers with testing and issue reporting.
 
-## 0Technical toolkit
+## TECHNICAL TOOLKIT
 
 Tools and technologies I've used or explored through coursework, projects and internships.
 
@@ -69,7 +69,7 @@ Tools and technologies I've used or explored through coursework, projects and in
 | Development & deployment | Git · GitHub · VS Code · Vercel |
 | Cloud & AI tools | AWS fundamentals · ChatGPT · Claude · GitHub Copilot · Gemini |
 
-## Education & credentials
+## EDUCATION & CREDENTIALS
 
 **Saveetha Engineering College**  
 Bachelor of Engineering in Computer Science · November 2022 – May 2026  
