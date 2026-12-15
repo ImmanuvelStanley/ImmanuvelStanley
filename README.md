@@ -1,65 +1,93 @@
-<p align="center">
-  <img src="./banner.svg" alt="Immanuvel Stanley — Computer Science Engineering Graduate" width="100%" />
-</p>
+<p align="center"><img src="./banner.svg" alt="Immanuvel Stanley A — Software, design and AI portfolio" width="100%" /></p>
 
 <p align="center">
-  <a href="https://immanuvelstanley-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1120?style=for-the-badge&amp;logo=vercel&amp;logoColor=22D3EE" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/immanuvel-stanley-308881271/"><img src="https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&amp;logoColor=22D3EE" alt="LinkedIn" /></a>
-  <a href="https://github.com/ImmanuvelStanley?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0B1120?style=for-the-badge&amp;logo=github&amp;logoColor=22D3EE" alt="Repositories" /></a>
+  <a href="https://immanuvelstanley-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6554D9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/immanuvel-stanley-308881271/"><img src="https://img.shields.io/badge/LinkedIn-282344?style=for-the-badge&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:immanuvelstanley@gmail.com"><img src="https://img.shields.io/badge/Email-282344?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
-## About me
+## 01 / About
 
-I am a Computer Science Engineering graduate (2026) with hands-on project experience in web applications, software development and UI/UX design. I enjoy exploring how technology works, turning ideas into usable products and learning through practical projects.
+I'm **Immanuvel Stanley A**, a Computer Science Engineering graduate from Saveetha Engineering College, based in Chennai, India. My interests span software development, modern web applications, UI/UX design and AI-powered solutions.
 
-My interests include modern web technologies, application design, API integration and AI-assisted development. I am open to entry-level opportunities where I can contribute, learn and grow as a technology professional.
+Through internships and personal projects, I've gained practical exposure to the software development lifecycle — from understanding requirements and prototyping interfaces to integrating APIs, testing applications and deployment. I enjoy exploring new tools, understanding how systems work and translating ideas into accessible, user-focused digital experiences.
 
-## Featured projects
-
-| Project | Overview | Explore |
+| Education | Experience | Career focus |
 | :--- | :--- | :--- |
-| **01 · AuraTrade** | Financial market screener and paper trading platform with interactive charts, market analytics and portfolio tools. **React · Vite · Tailwind CSS · Node.js** | [Live demo ↗](https://client-stanley3.vercel.app) · [Source ↗](https://github.com/ImmanuvelStanley/Auratrade) |
-| **02 · CodePlus** | Online coding and DSA practice platform. **Next.js · TypeScript** | [Live demo ↗](https://codeplus-two.vercel.app/) |
-| **03 · Elementro** | Browser-based UI component editor for designing and previewing frontend components. **React · TypeScript** | Project showcase |
+| B.E. Computer Science · 2026 | Full-stack AI training & UI/UX internships | Entry-level software, IT and technology opportunities |
+| CGPA: 7.8 | SkyllX · Retech Solutions | Web technologies · AI · Product design |
 
-## Technologies & tools
+## 02 / Selected work
 
-Technologies I have worked with or explored through projects and learning:
+### AuraTrade — Financial Trading Screener
+[![Explore AuraTrade](https://img.shields.io/badge/Live_project-6554D9?style=flat-square&logo=vercel&logoColor=white)](https://auratrade.in) [![Source code](https://img.shields.io/badge/Source_code-282344?style=flat-square&logo=github&logoColor=white)](https://github.com/ImmanuvelStanley/Auratrade)
 
-**Frontend**
+A responsive financial market screener built to make market information easier to explore through interactive layouts and data visualizations. Developed reusable frontend components and consistent styling to improve the overall user experience.
 
-![React](https://img.shields.io/badge/React-0B1120?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0B1120?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B1120?style=flat-square&logo=typescript&logoColor=60A5FA)
-![JavaScript](https://img.shields.io/badge/JavaScript-0B1120?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0B1120?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0B1120?style=flat-square&logo=css&logoColor=60A5FA)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B1120?style=flat-square&logo=tailwindcss&logoColor=22D3EE)
-![Vite](https://img.shields.io/badge/Vite-0B1120?style=flat-square&logo=vite&logoColor=A78BFA)
+**Stack:** React · Vite · Tailwind CSS
 
-**Backend & data**
+### CodePlus — Online Coding & DSA Platform
+[![Explore CodePlus](https://img.shields.io/badge/Live_project-6554D9?style=flat-square&logo=vercel&logoColor=white)](https://codeplus-two.vercel.app/)
 
-![Python](https://img.shields.io/badge/Python-0B1120?style=flat-square&logo=python&logoColor=60A5FA)
-![Node.js](https://img.shields.io/badge/Node.js-0B1120?style=flat-square&logo=nodedotjs&logoColor=6DA55F)
-![Express](https://img.shields.io/badge/Express-0B1120?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-0B1120?style=flat-square&logo=mongodb&logoColor=47A248)
-![Redis](https://img.shields.io/badge/Redis-0B1120?style=flat-square&logo=redis&logoColor=FF6467)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-0B1120?style=flat-square&logo=socketdotio&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0B1120?style=flat-square)
+A full-stack learning platform for coding practice, featuring authentication, curated data structures and algorithms problems, multi-language code compilation and progress tracking. Designed with a responsive, type-safe interface for solving and running code.
 
-**Development & deployment**
+**Stack:** Next.js · TypeScript
 
-![Git](https://img.shields.io/badge/Git-0B1120?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0B1120?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-0B1120?style=flat-square&logo=vercel&logoColor=white)
+### Elementro — Real-time UI Component Editor
+[![Explore Elementro](https://img.shields.io/badge/Live_project-6554D9?style=flat-square&logo=vercel&logoColor=white)](https://elementro.dev)
 
-## Current focus
+A browser-based visual editor for designing and previewing frontend components in real time. Uses modular architecture and structured state management to simplify the design-to-preview workflow.
 
-- Strengthening software development fundamentals and problem-solving skills.
-- Improving the usability, reliability and documentation of my projects.
-- Exploring AI-assisted workflows while developing a deeper understanding of the code.
+**Stack:** React · TypeScript
+
+## 03 / Professional experience
+
+**AI Full Stack Developer Intern (Python) — SkyllX, Bengaluru**  
+`SEP 2026 — DEC 2026`
+
+- Completed a four-month training and internship program covering Python, React, Django/FastAPI, REST APIs, JWT authentication and MySQL.
+- Built practical projects and a capstone AI application using generative AI, the OpenAI API and LangChain.
+
+**UI/UX Designer Intern — Retech Solutions, Chennai**  
+`JUN 2024 — JUL 2024`
+
+- Designed and prototyped Figma components for three products, refining user flows through iterative feedback.
+- Collaborated with a cross-functional Agile team to translate requirements into design specifications throughout the SDLC.
+- Supported developers with testing and issue reporting.
+
+## 04 / Technical toolkit
+
+Tools and technologies I've used or explored through coursework, projects and internships.
+
+| Domain | Technologies |
+| :--- | :--- |
+| Programming | Python · Java · JavaScript · TypeScript |
+| Frontend | React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · Responsive Design |
+| Backend & databases | REST APIs · SQL · MySQL · MongoDB · Supabase |
+| Internship exposure | Django · FastAPI · JWT · OpenAI API · LangChain |
+| Design | Figma · UI/UX · Prototyping |
+| Development & deployment | Git · GitHub · VS Code · Vercel |
+| Cloud & AI tools | AWS fundamentals · ChatGPT · Claude · GitHub Copilot · Gemini |
+
+## 05 / Education & credentials
+
+**Saveetha Engineering College**  
+Bachelor of Engineering in Computer Science · November 2022 – May 2026  
+CGPA: **7.8**
+
+| Certification | Issuer |
+| :--- | :--- |
+| Machine Learning Foundations Program | AWS |
+| Cloud Computing | NPTEL · IIT Kharagpur |
+| Applied AI Learning Challenge | Microsoft |
+| Introduction to Internet of Things | NPTEL · IIT Kharagpur |
+
+## 06 / What I'm working toward
+
+I'm continuing to strengthen software fundamentals, problem-solving, application architecture and practical AI integration. I value clear documentation, thoughtful interfaces, reliable functionality and collaborative development.
 
 ---
 
-<p align="center"><strong>Open to entry-level opportunities and collaboration.</strong><br />
-<a href="https://immanuvelstanley-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/immanuvel-stanley-308881271/">LinkedIn</a></p>
+<p align="center"><strong>Let's build something useful.</strong></p>
+<p align="center">Open to entry-level opportunities, learning and collaboration.<br/>
+<a href="https://immanuvelstanley-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/immanuvel-stanley-308881271/">LinkedIn</a> · <a href="mailto:immanuvelstanley@gmail.com">Email</a></p>
