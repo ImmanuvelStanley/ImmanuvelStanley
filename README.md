@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://immanuvelstanley-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6554D9?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/immanuvel-stanley-308881271/"><img src="https://img.shields.io/badge/LinkedIn-282344?style=for-the-badge&amp;logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/immanuvelstanley/"><img src="https://img.shields.io/badge/LinkedIn-282344?style=for-the-badge&amp;logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:immanuvelstanley@gmail.com"><img src="https://img.shields.io/badge/Email-282344?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </p>
 
