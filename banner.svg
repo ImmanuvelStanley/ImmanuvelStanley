@@ -1,23 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Immanuvel Stanley — Computer Science Engineering Graduate">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F20"/><stop offset="1" stop-color="#152E46"/></linearGradient>
-    <linearGradient id="accent"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#60A5FA"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#60A5FA" stroke-opacity=".12"/></pattern>
-    <radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".16"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
-  </defs>
-  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
-  <rect x="800" width="400" height="360" fill="url(#grid)" opacity=".65"/>
-  <ellipse cx="1000" cy="180" rx="250" ry="200" fill="url(#glow)"/>
-  <g font-family="DejaVu Sans, Arial, sans-serif">
-    <rect x="62" y="49" width="64" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="62" y="88" fill="#67E8F9" font-size="17" letter-spacing="4">DEVELOPER PORTFOLIO</text>
-    <text x="59" y="164" fill="#F1F5F9" font-size="54" font-weight="700" letter-spacing="-1">Immanuvel Stanley</text>
-    <text x="62" y="213" fill="#CBD5E1" font-size="24">Computer Science Engineering Graduate</text>
-    <text x="62" y="265" fill="#93A9BF" font-size="17" letter-spacing="1.1">SOFTWARE DEVELOPMENT   /   WEB TECHNOLOGIES   /   UI/UX</text>
-    <circle cx="1010" cy="171" r="91" fill="none" stroke="#60A5FA" stroke-opacity=".25" stroke-dasharray="4 9"/>
-    <rect x="943" y="104" width="134" height="134" rx="25" fill="#0D1B2B" stroke="#22D3EE" stroke-opacity=".45"/>
-    <path d="M984 148l-25 23 25 23m52-46 25 23-25 23m-17-55-19 64" fill="none" stroke="url(#accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="1010" y="292" font-size="11" text-anchor="middle" fill="#93A9BF" letter-spacing="2">DESIGN • BUILD • LEARN</text>
-  </g>
-  <rect x="0" y="348" width="1200" height="4" fill="url(#accent)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Immanuvel Stanley A — Engineering graduate, software development, UI/UX and AI applications">
+<defs>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#282344"/><stop offset="1" stop-color="#4338CA"/></linearGradient>
+  <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D9F99D"/><stop offset=".55" stop-color="#A78BFA"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+  <pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#FFFFFF" opacity=".14"/></pattern>
+  <clipPath id="clip"><rect x="838" y="16" width="346" height="250" rx="22"/></clipPath>
+</defs>
+<rect width="1200" height="420" rx="28" fill="#181823"/>
+<rect x="16" y="16" width="806" height="388" rx="22" fill="#F4F3F0"/>
+<rect x="838" y="16" width="346" height="250" rx="22" fill="url(#tile)"/>
+<rect x="838" y="16" width="346" height="250" rx="22" fill="url(#dots)"/>
+<g clip-path="url(#clip)">
+ <circle cx="1098" cy="92" r="128" fill="url(#orb)" opacity=".96"/>
+ <circle cx="1098" cy="92" r="94" fill="none" stroke="#F4F3F0" stroke-width="1.5" opacity=".65"/>
+ <circle cx="1098" cy="92" r="61" fill="none" stroke="#F4F3F0" stroke-width="1" opacity=".65"/>
+ <path d="M838 204C935 141 1002 248 1184 154" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="1.5"/>
+</g>
+<rect x="838" y="282" width="346" height="122" rx="22" fill="#D9F99D"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="52" y="67" font-size="15" font-weight="700" letter-spacing="2.6" fill="#56526B">PERSONAL PORTFOLIO / 2026</text>
+ <rect x="580" y="44" width="207" height="36" rx="18" fill="#E4E1F8"/>
+ <circle cx="601" cy="62" r="5" fill="#5B42C7"/>
+ <text x="616" y="67" font-size="14" font-weight="700" fill="#382C78">OPEN TO OPPORTUNITIES</text>
+ <text x="49" y="148" font-size="65" font-weight="700" letter-spacing="-3" fill="#191827">Immanuvel</text>
+ <text x="49" y="216" font-size="65" font-weight="700" letter-spacing="-3" fill="#191827">Stanley A<tspan fill="#6554D9">.</tspan></text>
+ <text x="52" y="263" font-size="24" fill="#56526B">Computer Science Engineering Graduate</text>
+ <path d="M52 293H785" stroke="#DAD8DF"/>
+ <text x="52" y="324" font-size="14" font-weight="700" fill="#6554D9" letter-spacing="1.4">01 / BUILD</text>
+ <text x="52" y="351" font-size="20" font-weight="700" fill="#191827">Software &amp; web</text>
+ <text x="309" y="324" font-size="14" font-weight="700" fill="#6554D9" letter-spacing="1.4">02 / DESIGN</text>
+ <text x="309" y="351" font-size="20" font-weight="700" fill="#191827">UI/UX experiences</text>
+ <text x="569" y="324" font-size="14" font-weight="700" fill="#6554D9" letter-spacing="1.4">03 / EXPLORE</text>
+ <text x="569" y="351" font-size="20" font-weight="700" fill="#191827">AI applications</text>
+ <text x="864" y="57" font-size="14" letter-spacing="2" font-weight="700" fill="#F4F3F0">IS / 26</text>
+ <text x="862" y="194" font-size="27" font-weight="700" fill="#FFFFFF">Build with purpose.</text>
+ <text x="862" y="225" font-size="17" fill="#E0DDFE">Design with empathy.</text>
+ <text x="864" y="317" font-size="13" letter-spacing="1.8" font-weight="700" fill="#3A4B2A">BASED IN</text>
+ <text x="862" y="361" font-size="36" font-weight="700" letter-spacing="-1" fill="#202818">Chennai, India</text>
+ <path d="M1147 306v22h-22m22-22-27 27" stroke="#202818" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</g></svg>
