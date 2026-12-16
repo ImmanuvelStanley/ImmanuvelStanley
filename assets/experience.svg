@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Experience">
+<title>Experience</title>
+<defs>
+
+<style>
+@keyframes draw{0%,58%,100%{stroke-dashoffset:0}78%{stroke-dashoffset:102}}
+.detail{stroke-dasharray:100;animation:draw 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M13 10V6q0-2 2-2h6q2 0 2 2v4 M7 10h22q3 0 3 3v13q0 3-3 3H7q-3 0-3-3V13q0-3 3-3Z M4 17q14 7 28 0" stroke="#3989ec" stroke-width="2.8" fill="none" /><path d="M16 20h4" stroke="#23bdb8" stroke-width="3.2" fill="none" class="detail" pathLength="100"/></g>
+</svg>

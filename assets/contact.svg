@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Contact">
+<title>Contact</title>
+<defs>
+
+<style>
+@keyframes draw{0%,58%,100%{stroke-dashoffset:0}78%{stroke-dashoffset:102}}
+.detail{stroke-dasharray:100;animation:draw 7s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M4 17 32 4 21 31l-5-11Z" stroke="#3989ec" stroke-width="2.8" fill="none" /><path d="M16 20 32 4" stroke="#23bdb8" stroke-width="3.2" fill="none" class="detail" pathLength="100"/></g>
+</svg>
