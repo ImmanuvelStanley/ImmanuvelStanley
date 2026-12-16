@@ -1,4 +1,4 @@
-<a href="https://immanuvelstanley-portfolio.vercel.app/"><img src="./banner.svg" width="100%" alt="Immanuvel Stanley A — Full-stack developer, open to work" /></a>
+<a href="https://immanuvelstanley-portfolio.vercel.app/"><img src="./assets/banner.svg" width="100%" alt="Immanuvel Stanley A — Full-stack developer, open to work" /></a>
 
 <p align="center">
   <strong><a href="https://immanuvelstanley-portfolio.vercel.app/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/immanuvelstanley/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:immanuvelstanley@gmail.com">Email me</a></strong>
